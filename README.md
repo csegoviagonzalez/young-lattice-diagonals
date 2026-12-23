@@ -25,5 +25,3 @@ Open [Audit.lean](Audit.lean) and expand **All Messages** in Lean InfoView. The 
 The [audit loop](Audit.lean#L10) checks every declaration in the three mathematical modules, including private results. It fails if a declaration depends on an axiom outside `propext`, `Classical.choice` and `Quot.sound`, including `sorryAx`. Compare your output with the [recorded Linux run](verification.txt).
 
 If Lean reports `unknown module prefix 'Mathlib'`, check that you opened the whole project folder. Run `bash preparar.sh` there and wait for it to finish. If the editor still shows the previous error, open the Command Palette with **⇧⌘P** on macOS or **Ctrl+Shift+P** on Linux and select **Lean 4: Restart File**.
-
-The Lean development was prepared with assistance from ChatGPT.
