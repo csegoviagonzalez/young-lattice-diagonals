@@ -1,0 +1,21 @@
+name = "youngDiagonals"
+version = "1.0.0"
+defaultTargets = ["YoungAnalysis", "YoungLattice", "Bridge", "Audit"]
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "v4.37.1"
+
+[[lean_lib]]
+name = "YoungAnalysis"
+
+[[lean_lib]]
+name = "YoungLattice"
+
+[[lean_lib]]
+name = "Bridge"
+
+[[lean_lib]]
+name = "Audit"

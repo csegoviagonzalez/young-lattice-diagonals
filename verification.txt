@@ -1,0 +1,73 @@
+Lean and Mathlib verification
+Lean (version 4.37.1, x86_64-unknown-linux-gnu, commit 6be762c4573d467cf3159beda61a8e74cc269a36, Release)
+Compiling YoungLattice.lean
+YoungLattice.assemblySegment (s n r : Nat) (hs : 1 ≤ s) (_hsn : s ≤ n) (hr : 1 ≤ r) :
+  (total (indices (n - s + 1)) fun i => Ehat (harmonicSegment s n) i (i + r - 1)) = ↑(n - s + 1) / ↑s ^ r
+YoungLattice.assembly (n r : Nat) (hn : 1 ≤ n) (hr : 1 ≤ r) :
+  (total (indices n) fun i => Ehat (harmonicAlphabet n) i (i + r - 1)) = ↑n
+'YoungLattice.mem_partitions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'YoungLattice.mem_orbit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'YoungLattice.orbit_nodup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'YoungLattice.generating_by_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'YoungLattice.assemblyProduct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'YoungLattice.segmentTelescopes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'YoungLattice.assemblySegment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'YoungLattice.assembly' depends on axioms: [propext, Classical.choice, Quot.sound]
+'YoungLattice.weightedCoeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'YoungLattice.weightedProduct_diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'YoungLattice.reduced_partition_bijection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'YoungLattice.restore_reduce' depends on axioms: [propext, Classical.choice, Quot.sound]
+'YoungLattice.reduce_restore' depends on axioms: [propext, Classical.choice, Quot.sound]
+'YoungLattice.partition_depth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'YoungLattice.harmonic_normalization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'YoungLattice.expectation_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'YoungLattice.lengthProbability_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'YoungLattice.Dweighted_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'YoungLattice.Cfinite_families' depends on axioms: [propext, Classical.choice, Quot.sound]
+'YoungLattice.Cfinite_depths' depends on axioms: [propext, Classical.choice, Quot.sound]
+'YoungLattice.restore_partition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'YoungLattice.newton_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'YoungLattice.normalizedProduct_depths' depends on axioms: [propext, Classical.choice, Quot.sound]
+'YoungLattice.geometric_remainder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'YoungLattice.regulatedCoeff_truncation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'YoungLattice.Cfamily_partition_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'YoungLattice.Cdepth_above_excess' depends on axioms: [propext, Classical.choice, Quot.sound]
+'YoungLattice.normalized_diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'YoungLattice.harmonic_Cfinite' depends on axioms: [propext, Classical.choice, Quot.sound]
+YoungLattice.lean OK
+Compiling YoungAnalysis.lean
+YoungAnalysis.lean OK
+Compiling Bridge.lean
+Bridge.lean OK
+Compiling Audit.lean
+YoungLattice | declarations 465 | theorem entries 346 | [Quot.sound, Classical.choice, propext]
+YoungAnalysis | declarations 616 | theorem entries 523 | [Quot.sound, Classical.choice, propext]
+Bridge | declarations 51 | theorem entries 47 | [Quot.sound, Classical.choice, propext]
+'YoungLattice.assembly' depends on axioms: [propext, Classical.choice, Quot.sound]
+'YoungAnalytic.uniform_asymptotic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'YoungAnalytic.moment_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'YoungAnalytic.weighted_limit_Eweighted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'YoungAnalytic.global_weighted_asymptotic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'YoungAnalytic.weighted_mass_l1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'YoungAnalytic.double_decomposition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'YoungAnalytic.Cdepth_harmonic_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'YoungAnalytic.MZV_depth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'YoungAnalytic.partition_MZV' depends on axioms: [propext, Classical.choice, Quot.sound]
+'YoungAnalytic.exp_gamma_MZV' depends on axioms: [propext, Classical.choice, Quot.sound]
+'YoungAnalytic.Crd_newton' depends on axioms: [propext, Classical.choice, Quot.sound]
+'YoungAnalytic.Q_harmonic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'YoungAnalytic.square_summable_expansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'YoungAnalytic.finite_total_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'YoungAnalytic.alphabet_proportions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'YoungAnalytic.prime_diagonals' depends on axioms: [propext, Classical.choice, Quot.sound]
+'YoungAnalytic.depthCoeff_partitions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'YoungAnalytic.Crd_mem_zetaRing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'YoungAnalytic.C_third' depends on axioms: [propext, Classical.choice, Quot.sound]
+'YoungAnalytic.D_proportions_l1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'YoungAnalytic.rationalPrefix_Cdepth_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'YoungAnalytic.CnuA' depends on axioms: [propext, Classical.choice, Quot.sound]
+'YoungAnalytic.CrA_depth_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'YoungAnalytic.meisselMertens_iff_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'YoungAnalytic.Q44' depends on axioms: [propext, Classical.choice, Quot.sound]
+Audit.lean OK
+All four modules passed.
