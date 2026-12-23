@@ -1,6 +1,6 @@
 # From the paper to the proofs
 
-The section numbers follow [Young-lattice diagonals with symmetric polynomials](https://arxiv.org/abs/2608.22561). Each link opens the source at the corresponding declaration.
+The section numbers follow [Young-lattice diagonals with symmetric polynomials](https://arxiv.org/pdf/2608.22561). Each link opens the source at the corresponding declaration.
 
 [YoungLattice.lean](YoungLattice.lean) uses the namespace `YoungLattice`. [YoungAnalysis.lean](YoungAnalysis.lean) and [Bridge.lean](Bridge.lean) both use `YoungAnalytic`. The latter file identifies the finite partition sums with the analytic coefficients.
 
