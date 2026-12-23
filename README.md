@@ -1,6 +1,6 @@
 # Young-lattice diagonals with symmetric polynomials
 
-Lean companion to the [paper by Ricardo Gómez-Aíza and Carlos Segovia](https://arxiv.org/abs/2608.22561).
+Lean companion to the [paper by Ricardo Gómez-Aíza and Carlos Segovia](https://arxiv.org/pdf/2608.22561).
 
 The [guide to the formalization](FORMALIZATION.md) links the main results in §§2–7 to their Lean statements and explains the scope of the proofs. Two places to start are [Espinosa’s Assembly Theorem](YoungLattice.lean#L757) and [the logarithmically weighted asymptotic](Bridge.lean#L165).
 
